@@ -30,3 +30,7 @@ export POWERLINE_CONFIG_OVERRIDES='ext.shell.theme="compact"'
 export POWERLINE_CONFIG_OVERRIDES='ext.shell.theme="default"'
 ```
 
+### default alias
+```sh evaluate
+. ~/.dotfiles/zsh/.zshrc.d/powerline.zsh
+```
